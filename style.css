@@ -1,0 +1,98 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.hero{
+    width: 100%;
+    min-height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-image: url(https://starlink.com/public-files/residential_b_hero_d.webp);
+    background-size: cover;
+}
+h1{
+    color: white;
+    text-align: center;
+    font-size: 35px;
+}
+.subhero{
+    font-size: 25px;
+    color: white;
+}
+.hero p{
+    color: white;
+}
+.contenedorP{
+    width: 100%;
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.contenedorW{
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 16px;
+}
+img{
+    width: 80%;
+    border-radius: 6px;
+}
+.nieto{
+    width:45% ;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+            a{
+                text-decoration: none;
+                background-color: rgb(54, 54, 247);
+                color: white;
+                padding: 16px;
+                border-radius: 16px;
+                font-weight: 700;
+            }   
+}
+video{
+    width: 80%;
+}
+div{
+    min-width: 350px;
+    margin: 20px 6px ;
+}
+#columna{
+    flex-direction: column;
+    align-items: flex-start;
+}
+#column2{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: black;
+    color: white;
+}
+main{
+    max-width: 950px;
+    width: 90vw;
+}
+.wasa{
+    width: 50px;
+    position: fixed;
+    right:16px ;
+    bottom: 16px;
+}
+.wasa img{
+    width: 100%;
+}
